@@ -2,7 +2,9 @@
 
 Near is a social networking android application developed as part of an undergraduate thesis at the University of Macedonia. It prioritizes privacy through the implementation of the Two Hop Privacy algorithm. Users can view nearby friends based on shared points of interest (POIs) as their location. It serves as an experimental environment to explore efficient methods, including SQLite, Spatialite, KD-Tree, R-Tree, QD-Tree and web service, for integrating and querying location data while prioritizing user privacy.
 
-#### [New Version in Flutter](https://github.com/stanimeros/near-flutter)
+> **Archived.** This is the original Android (Java) version, kept as the code for the MEDES 2025 paper
+> [Near: A Mobile Social Network for Finding Nearest Users with Privacy Preservation](https://doi.org/10.1007/978-3-031-93598-5_11).
+> The servers are shut down. The maintained version is **[near-flutter](https://github.com/stanimeros/near-flutter)**.
 
 ## Features
 
@@ -11,16 +13,9 @@ Near is a social networking android application developed as part of an undergra
 - **Privacy-First**: Implements the Two Hop Privacy algorithm to prioritize user privacy.
 - **OpenStreetMap Integration**: Utilizes points of interest (POIs) data from OpenStreetMap (OSM).
 
-## Demo Credentials
-
-To test the application, you can use the following demo credentials:
-- **Phone**: 6912345678
-- **Password**: test
-
 ## API and Server Configuration
 
 - The repository includes the necessary API for the application.
-- By default, the app connects to our server.
 - To connect to your own server:
   - Update the `connect.php` file in the API with your database credentials.
   - Modify the server URL in the `HttpHelper.java` file within the app.
@@ -67,13 +62,3 @@ To test the application, you can use the following demo credentials:
 <img src="https://github.com/user-attachments/assets/e2310c32-d358-4dec-b71a-571a50ab6b80" width="30%"></img>
 </p>
 <img src="https://github.com/user-attachments/assets/494005cc-ce86-4a50-b10f-bfd903c73da6" width="100%"></img>
-
-
-
-
-
-
-
-
-
-

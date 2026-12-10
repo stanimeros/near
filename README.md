@@ -2,7 +2,7 @@
 
 Near is a social networking android application developed as part of an undergraduate thesis at the University of Macedonia. It prioritizes privacy through the implementation of the Two Hop Privacy algorithm. Users can view nearby friends based on shared points of interest (POIs) as their location. It serves as an experimental environment to explore efficient methods, including SQLite, Spatialite, KD-Tree, R-Tree, QD-Tree and web service, for integrating and querying location data while prioritizing user privacy.
 
-> **Archived.** This is the original Android (Java) version, kept as the code for the MEDES 2025 paper
+> This is the original Android (Java) version, kept as the code for the MEDES 2025 paper
 > [Near: A Mobile Social Network for Finding Nearest Users with Privacy Preservation](https://doi.org/10.1007/978-3-031-93598-5_11).
 > The servers are shut down. The maintained version is **[near-flutter](https://github.com/stanimeros/near-flutter)**.
 
